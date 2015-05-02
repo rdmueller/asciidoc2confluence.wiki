@@ -1,0 +1,2 @@
+:ext-relative: {outfilesuffix}
+* link:Design-Decisions{ext-relative}[] 
